@@ -43,6 +43,8 @@
 | **《人脸识别技术应用安全管理办法》** | 部门规章 | 2025-03-14 | 规范人脸识别技术应用，保护公民权益 |
 | **《关于深入实施“人工智能+”行动的意见》** | 行政规范性文件 | 2025-08-01 | 中国 AI 发展的首个系统性顶层设计 |
 
+- [China Policy Tracker Data (2026–2027)](https://github.com/cpcvoice-research/china-policy-tracker-data) ([DOI: 10.5281/zenodo.25443326](https://doi.org/10.5281/zenodo.25443326)) — Open CC BY 4.0 bilingual CSV/JSON datasets of primary-source PRC `.gov.cn` regulations covering dual-use export control HS codes, anti-dumping & retail consumption tax schedules, PIPL/CAC cross-border data pathways & FTZ negative lists, and compliance deadlines.
+
 ---
 
 ## 最新安全标准 (2025-2026)
